@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">threadDescarga</string>
+    <string name="descripcion">Para realizar la descarga del archivo, presione en el botón de la parte inferior y espere a que descargue al 100%</string>
+    <string name="tv_iniciando_descarga">Iniciando la descarga en breve...</string>
+    <string name="tv_descarga_completada">La descarga fue completada</string>
+</resources>
